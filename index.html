@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet"
+        type="text/css" />
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <a href="#">FILM TARSNAK</a>
+        </div>
+        <div class="navbar-links">
+            <a href="#">دسته‌بندی‌ها</a>
+            <a href="#">فیلم</a>
+            <a href="#">سریال</a>
+            <a href="#">بازیگران</a>
+            <a href="#">جدیدترین دوبله‌ها</a>
+        </div>
+        <div class="navbar-icons">
+            <button class="nav-icon-btn" title="پروفایل">👤</button>
+            <button class="nav-icon-btn" title="جستجو">🔍</button>
+            <button class="nav-icon-btn" title="اعلان‌ها">🔔</button>
+            <button class="nav-icon-btn" title="منوی بیشتر">❮</button>
+        </div>
+    </nav>
+
+    <div class="sub-header">
+        <div class="sub-header-top-row">
+            <button class="back-button">بازگشت</button>
+        </div>
+        <div class="sub-header-bottom-row">
+            <div class="title-group">
+                <h2 id="sub-header-title">EL CAMINO</h2>
+                <p id="sub-header-subtitle">سریال ال کامینو</p>
+            </div>
+            <div class="info-group">
+                <span class="episode-info">فصل ۲ - قسمت ۵</span>
+                <div class="quality-selector-wrapper">
+                    <select name="quality" id="quality-select" class="quality-select">
+                        <option value="1080p">1080p - WEBDL</option>
+                        <option value="720p">720p - WEBDL</option>
+                        <option value="480p">480p - WEBDL</option>
+                    </select>
+                    <span>کیفیت</span>
+                </div>
+                <div class="imdb-rating-box">
+                    <span id="sub-header-imdb">-</span>
+                    <span class="flag-icon">🇮🇲</span>
+                </div>
+                <div class="user-rating">
+                    <div class="stars" data-rating="0">
+                        <span class="star" data-value="5">&#9733;</span>
+                        <span class="star" data-value="4">&#9733;</span>
+                        <span class="star" data-value="3">&#9733;</span>
+                        <span class="star" data-value="2">&#9733;</span>
+                        <span class="star" data-value="1">&#9733;</span>
+                    </div>
+                    <span>۴.۵ / ۵</span>
+                </div>
+                <button class="icon-btn" title="ذخیره">🔖</button>
+                <button class="icon-btn" title="اشتراک‌گذاری">🔗</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <main class="main-content">
+            <div class="video-player-container">
+                <img id="video-poster" src="https://via.placeholder.com/800x450.png?text=Loading..." alt="Video Poster">
+                <div class="play-button-overlay">
+                    <svg class="play-icon" viewBox="0 0 100 100"><polygon points="40,30 70,50 40,70"></polygon></svg>
+                </div>
+            </div>
+
+            <div class="server-selection-container">
+                <div class="server-buttons">
+                    <button class="server-btn active">پلیمر تلویزیون های سامسونگ</button>
+                    <button class="server-btn">پلیمر تلویزیون های قدیمی</button>
+                    <button class="server-btn">پلیمر تلویزیون های قدیمی</button>
+                </div>
+                <div class="report-problem">
+                    <span>حین تماشا با مشکلی رو به رو شدید؟</span>
+                    <a href="#">اعلام مشکل</a>
+                </div>
+            </div>
+
+            <div class="subscription-alert">
+                <span class="alert-icon">⚠️</span>
+                <span>پیش از شروع تماشای آنلاین وی پی ان خود را خاموش کنید</span>
+                <button class="subscribe-btn">خرید اشتراک</button>
+            </div>
+
+            <div class="movie-info-container">
+                <div class="info-left">
+                    <h1 id="title-fa">در حال بارگذاری...</h1>
+                    <p id="title-en-year">Loading...</p>
+                    <div class="ratings">
+                        <div class="rating-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Rotten_Tomatoes.svg" alt="Rotten Tomatoes">
+                            <span id="rotten-tomatoes-rating">-</span>
+                        </div>
+                        <div class="rating-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Metacritic.svg" alt="Metacritic">
+                            <span id="metacritic-rating">-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="movie-details">
+                <p><strong>کارگردان:</strong> <span id="director">...</span></p>
+                <p><strong>بازیگران:</strong> <span id="actors">...</span></p>
+                <p><strong>ژانر:</strong> <span id="genre">...</span></p>
+                <p id="summary"><strong>خلاصه داستان:</strong> ...</p>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <h2>فیلم‌های مرتبط</h2>
+            <div id="related-movies-list">
+                </div>
+        </aside>
+
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
